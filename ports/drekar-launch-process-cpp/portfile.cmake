@@ -1,8 +1,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO johnwason/drekar-launch-process-cpp
-    REF v0.1.2
-    SHA512 4e0e693d4feb79e6bddea3f95e326d10d33a6b937ab4d66c6e060fb7a6ee96f63373475197ce64a9178d58aeae957bdc43181ddb3cabdef450960bc077093ff5
+    REF v0.1.3
+    SHA512 2b9e2306c17eeb1fd80383bb8f233631ce53d7b39bba25694e461b10fb1e21681a69ab360a63b49fa3649f149ed25b9e77545baab93221f85f97d92cb7701bc1
     HEAD_REF master
 )
 
