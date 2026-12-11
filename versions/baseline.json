@@ -1,7 +1,7 @@
 {
   "default": {
     "drekar-launch-process-cpp": {
-      "baseline": "0.1.0",
+      "baseline": "0.1.2",
       "port-version": 0
     },
     "robotraconteur": {
